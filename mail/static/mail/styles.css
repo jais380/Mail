@@ -1,0 +1,51 @@
+#reply-subject {
+    min-height: 40px;
+}
+
+#reply-body {
+    min-height: 100px;
+}
+
+.mail {
+    padding-right: 5px;
+    padding-left: 5px;
+    padding-bottom: 20px;
+    border: 1px solid black;
+    overflow-wrap: break-word;
+}
+
+.sender {
+    font-weight: bold;
+}
+
+.con {
+    width: 100%;
+}
+
+.timestamp {
+    float: right;
+    font-style: italic;
+    font-size: smaller;
+    margin-bottom: 0px;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-wrap: break-word;
+}
+
+.cont {
+  display: flex;
+  justify-content: space-between;
+  width: 100%; 
+  height: 50px;
+  align-items: center; 
+}
+
+.exit {
+    border: 1px solid black;
+    border-radius: 45%;
+    background-color: darkgray;
+}
